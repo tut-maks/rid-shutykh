@@ -142,6 +142,11 @@ if 'text-history-rev20' not in have:
     md = h['value']['md']
     assert md.count(ANCH) == 1 and 'rev1811sh22' not in md
     md = md.replace(ANCH, ANCH + '\n\n' + PARA, 1)
+    # речення про дочок Віри стояло не на місці (після Конона й Ігната) — повертаємо в абзац про Віру
+    SV = " Від Валентина Коваленка в неї дві дочки — Оксана й [[p:halyna_kov|Галина]], а від другого чоловіка, [[p:volodymyr_st|Володимира Сторожицького]], — дочка [[p:antonina_l|Антоніна]] (у шлюбі Лук'яненко)."
+    AV = "(ім'я відоме з по батькові Оксани)."
+    if md.count(SV) == 1 and md.count(AV) == 1 and md.find(SV) > md.find(AV) + len(AV) + 5:
+        md = md.replace(SV, '', 1).replace(AV, AV + SV, 1)
     m.append({'key': 'text-history-rev20', 'kind': 'text', 'id': 'history', 'value': {**h['value'], 'md': md}})
 if 'hyps-rev20' not in have:
     y = [i for i in m if i['kind'] == 'text' and i.get('id') == 'hyps'][-1]
