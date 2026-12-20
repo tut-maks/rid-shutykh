@@ -40,6 +40,7 @@ PH = [  # (n, key, persons, caption)
  (6, 'derhachovy-molodi', ['semen_der', 'mariia_vol_der'],
   'Підпис родини: «Дергачевы в молодости». Чоловік у військовій формі з погонами й медалями, поруч жінка. Є припущення, що це Семен Матвійович і Марія Володимирівна Дергачови, на підставі підпису й того, що фото надіслано разом з їхніми. Надіслано 21.12.2026.'),
 ]
+CW = {1: ' (Gemini обрізав лише верхній портрет; пропорції облич трохи інші — звіряйте з оригіналом)', 5: ' (обличчя дрібні — ШІ міг змінити дрібні деталі, напр. окуляри в чоловіка внизу праворуч; звіряйте з оригіналом)', 6: ' (на оригіналі обличчя бліді — ШІ підсилив риси; звіряйте з оригіналом)'}
 for n, k, persons, cap in PH:
     fn = f'dph-{k}.jpg'; tn = f'dph-{k}-t.jpg'
     if not os.path.exists(R + 'seed/import/' + fn):
@@ -55,7 +56,7 @@ for n, k, persons, cap in PH:
             t = Image.open(g).convert('RGB'); t.thumbnail((420, 420)); t.save(R + 'seed/import/' + gtn, quality=82)
         for p in persons:
             add({'key': f'dph-{k}-c-{p}'[:60], 'kind': 'photo', 'person': p, 'file': gfn, 'thumb': gtn,
-                 'caption': 'Кольоризовано ШІ (Gemini), 21.12.2026; оригінал — поруч. ' + cap})
+                 'caption': 'Кольоризовано ШІ (Gemini), 21.12.2026; оригінал — поруч' + (CW.get(n, '') ) + '. ' + cap})
 
 m.extend(new)
 json.dump(m, open(MAN, 'w'), ensure_ascii=False, indent=1)
