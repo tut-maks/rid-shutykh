@@ -154676,5 +154676,80 @@
   "kind": "photodel",
   "person": "mariia_vol_der",
   "of": "dph-derhachovy-molodi-c-mariia_vol_der"
+ },
+ {
+  "key": "av2112-franya",
+  "kind": "personpatch",
+  "person": "franya",
+  "set": {
+   "portrait": "863cca5b-3117-4826-85a0-8ee1ab97c74a",
+   "pc": {
+    "id": "863cca5b-3117-4826-85a0-8ee1ab97c74a",
+    "x": 0.0,
+    "y": 0.22,
+    "s": 0.5,
+    "r": 1.3333
+   }
+  }
+ },
+ {
+  "key": "av2112-leonid_hr",
+  "kind": "personpatch",
+  "person": "leonid_hr",
+  "set": {
+   "portrait": "a30805df-2cc3-4c9b-bde0-92728115eacb",
+   "pc": {
+    "id": "a30805df-2cc3-4c9b-bde0-92728115eacb",
+    "x": 0.5,
+    "y": 0.2,
+    "s": 0.5,
+    "r": 1.3333
+   }
+  }
+ },
+ {
+  "key": "av2112-semen_der",
+  "kind": "personpatch",
+  "person": "semen_der",
+  "set": {
+   "portrait": "632e1c93-a400-4857-8b5c-2fd609b471e0",
+   "pc": {
+    "id": "632e1c93-a400-4857-8b5c-2fd609b471e0",
+    "x": 0.2,
+    "y": 0.04,
+    "s": 0.6,
+    "r": 1.3333
+   }
+  }
+ },
+ {
+  "key": "av2112-mariia_vol_der",
+  "kind": "personpatch",
+  "person": "mariia_vol_der",
+  "set": {
+   "portrait": "ebd7252a-984c-432b-bcd4-9fc8e1afdb1b",
+   "pc": {
+    "id": "ebd7252a-984c-432b-bcd4-9fc8e1afdb1b",
+    "x": 0.1,
+    "y": 0.06,
+    "s": 0.36,
+    "r": 0.75
+   }
+  }
+ },
+ {
+  "key": "av2112-mykola_lev",
+  "kind": "personpatch",
+  "person": "mykola_lev",
+  "set": {
+   "portrait": "ddb8d84c-f653-46a8-85a5-dee3956f4538",
+   "pc": {
+    "id": "ddb8d84c-f653-46a8-85a5-dee3956f4538",
+    "x": 0.43,
+    "y": 0.245,
+    "s": 0.24,
+    "r": 1.3703
+   }
+  }
  }
 ]
