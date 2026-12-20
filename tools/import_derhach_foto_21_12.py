@@ -50,14 +50,19 @@ for n, k, persons, cap in PH:
         add({'key': f'dph-{k}-{p}'[:60], 'kind': 'photo', 'person': p, 'file': fn, 'thumb': tn, 'caption': cap})
     g = G + f'{n}.jpg'  # прийнята кольоризована версія
     if os.path.exists(g):
-        gfn = f'dph-{k}-c.jpg'; gtn = f'dph-{k}-c-t.jpg'
+        sfx = 'c2' if n == 6 else 'c'  # №6: перша версія Gemini відхилена (зробив Семена старим) — друга спроба
+        gfn = f'dph-{k}-{sfx}.jpg'; gtn = f'dph-{k}-{sfx}-t.jpg'
         if not os.path.exists(R + 'seed/import/' + gfn):
             shutil.copyfile(g, R + 'seed/import/' + gfn)
             t = Image.open(g).convert('RGB'); t.thumbnail((420, 420)); t.save(R + 'seed/import/' + gtn, quality=82)
         for p in persons:
-            add({'key': f'dph-{k}-c-{p}'[:60], 'kind': 'photo', 'person': p, 'file': gfn, 'thumb': gtn,
+            add({'key': f'dph-{k}-{sfx}-{p}'[:60], 'kind': 'photo', 'person': p, 'file': gfn, 'thumb': gtn,
                  'caption': 'Кольоризовано ШІ (Gemini), 21.12.2026; оригінал — поруч' + (CW.get(n, '') ) + '. ' + cap})
 
+# прибрати відхилену першу кольорову версію №6, якщо її вже імпортовано
+for p in ['semen_der', 'mariia_vol_der']:
+    add({'key': f'dph-del-molodi-c-{p}', 'kind': 'photodel', 'person': p, 'of': f'dph-derhachovy-molodi-c-{p}'})
+m = [x for x in m if not str(x.get('key', '')).startswith('dph-derhachovy-molodi-c-')]
 m.extend(new)
 json.dump(m, open(MAN, 'w'), ensure_ascii=False, indent=1)
 print('додано', len(new))

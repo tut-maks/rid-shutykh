@@ -154252,19 +154252,31 @@
   "caption": "Кольоризовано ШІ (Gemini), 21.12.2026; оригінал — поруч (обличчя дрібні — ШІ міг змінити дрібні деталі, напр. окуляри в чоловіка внизу праворуч; звіряйте з оригіналом). Родинне фото Дергачових, надіслано 21.12.2026. Підпис родини: «Это твой прадед Дергачев Семён Матвеевич и прабабушка Мария Владимировна. Внизу семья Дергачевых. На фото внизу слева твой папа Руслан.» За словами родини, внизу ліворуч — [[p:ruslan_d|Руслан Валентинович]]. Хто інші — поки не підписано."
  },
  {
-  "key": "dph-derhachovy-molodi-c-semen_der",
+  "key": "dph-derhachovy-molodi-c2-semen_der",
   "kind": "photo",
   "person": "semen_der",
-  "file": "dph-derhachovy-molodi-c.jpg",
-  "thumb": "dph-derhachovy-molodi-c-t.jpg",
+  "file": "dph-derhachovy-molodi-c2.jpg",
+  "thumb": "dph-derhachovy-molodi-c2-t.jpg",
   "caption": "Кольоризовано ШІ (Gemini), 21.12.2026; оригінал — поруч (на оригіналі обличчя бліді — ШІ підсилив риси; звіряйте з оригіналом). Підпис родини: «Дергачевы в молодости». Чоловік у військовій формі з погонами й медалями, поруч жінка. Є припущення, що це Семен Матвійович і Марія Володимирівна Дергачови, на підставі підпису й того, що фото надіслано разом з їхніми. Надіслано 21.12.2026."
  },
  {
-  "key": "dph-derhachovy-molodi-c-mariia_vol_der",
+  "key": "dph-derhachovy-molodi-c2-mariia_vol_der",
   "kind": "photo",
   "person": "mariia_vol_der",
-  "file": "dph-derhachovy-molodi-c.jpg",
-  "thumb": "dph-derhachovy-molodi-c-t.jpg",
+  "file": "dph-derhachovy-molodi-c2.jpg",
+  "thumb": "dph-derhachovy-molodi-c2-t.jpg",
   "caption": "Кольоризовано ШІ (Gemini), 21.12.2026; оригінал — поруч (на оригіналі обличчя бліді — ШІ підсилив риси; звіряйте з оригіналом). Підпис родини: «Дергачевы в молодости». Чоловік у військовій формі з погонами й медалями, поруч жінка. Є припущення, що це Семен Матвійович і Марія Володимирівна Дергачови, на підставі підпису й того, що фото надіслано разом з їхніми. Надіслано 21.12.2026."
+ },
+ {
+  "key": "dph-del-molodi-c-semen_der",
+  "kind": "photodel",
+  "person": "semen_der",
+  "of": "dph-derhachovy-molodi-c-semen_der"
+ },
+ {
+  "key": "dph-del-molodi-c-mariia_vol_der",
+  "kind": "photodel",
+  "person": "mariia_vol_der",
+  "of": "dph-derhachovy-molodi-c-mariia_vol_der"
  }
 ]
