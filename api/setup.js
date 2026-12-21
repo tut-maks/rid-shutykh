@@ -83,7 +83,7 @@ export default handler(async (req, res, _c, url) => {
         await db.put(p, buf, 'image/jpeg'); let thumb = null; const tb = read(it.thumb); if (tb) { thumb = p.replace(/\.jpg$/, '-t.jpg'); await db.put(thumb, tb, 'image/jpeg'); }
         const [ph] = await db.insert('photos', { person_id: person.id, path: p, thumb, caption: String(it.caption || '').slice(0, 500), mime: 'image/jpeg', size: buf.length, created_by: by });
         await revision('photo', ph.id, 'create', null, { person_id: person.id, caption: it.caption, path: p }, by);
-        if (it.portrait) { const nd = { ...person.data, portrait: ph.id }; await db.update('persons', { eq: { id: person.id } }, { data: nd, version: person.version + 1, updated_by: by, updated_at: new Date().toISOString() }); await revision('person', person.id, 'update', person.data, nd, by); }
+        if (it.portrait) { const nd = { ...person.data, portrait: ph.id, ...(it.pc ? { pc: { ...it.pc, id: ph.id } } : {}) }; /* pc — кадр обличчя на цьому новому фото */ await db.update('persons', { eq: { id: person.id } }, { data: nd, version: person.version + 1, updated_by: by, updated_at: new Date().toISOString() }); await revision('person', person.id, 'update', person.data, nd, by); }
         out.push(key + ': ok');
       } else if (it.kind === 'photodel') { // прибрати фото, яке колись додав імпорт (напр. замінили обрізаним)
         const p = `photos/${String(it.person)}/imp-${String(it.of).replace(/[^a-z0-9_-]/gi, '')}.jpg`;

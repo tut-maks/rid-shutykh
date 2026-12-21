@@ -154838,5 +154838,217 @@
    ]
   ],
   "append": "Нагородний лист на перший орден Червоної Зірки ([[d:pn2112dernl|скан, 15.05.1945]]): лейтенант, командир лісопильного взводу роти механізації мостових робіт 2-го окремого батальйону механізації залізничних робіт 5-ї залізничної Познанської Червонопрапорної бригади (1-й Білоруський фронт); з травня 1944 р. керував лісозаводом на станції Рафалівка, систематично перевиконував завдання із заготівлі елементів мостових конструкцій; кандидат у члени ВКП(б) з 1941 р.; у Червоній Армії з 1939 р. (Слободо-Туринський РВК Свердловської обл.). Нагороджений наказом по бригаді № 022/Н від 17.05.1945."
+ },
+ {
+  "key": "dph-franya-leonid-o2-franya",
+  "kind": "photo",
+  "person": "franya",
+  "file": "dph-franya-leonid-o2.jpg",
+  "thumb": "dph-franya-leonid-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Підпис родини: «Бабушка Франя и дед Леня, внизу бабушкина сестра Мария». Угорі — [[p:franya|Франка Ігнатівна]] і [[p:leonid_hr|Леонід Талімонович]] Грищенки; на нижньому фото — сестра Франі [[p:mariia_ser|Марія Ігнатівна]] (Тихонова). Фото з родинного архіву, надіслано 21.12.2026.",
+  "portrait": true,
+  "pc": {
+   "x": 0.0,
+   "y": 0.0756,
+   "s": 0.5,
+   "r": 1.125
+  }
+ },
+ {
+  "key": "dph-del-franya-leonid-franya",
+  "kind": "photodel",
+  "person": "franya",
+  "of": "dph-franya-leonid-franya"
+ },
+ {
+  "key": "dph-franya-leonid-o2-leonid_hr",
+  "kind": "photo",
+  "person": "leonid_hr",
+  "file": "dph-franya-leonid-o2.jpg",
+  "thumb": "dph-franya-leonid-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Підпис родини: «Бабушка Франя и дед Леня, внизу бабушкина сестра Мария». Угорі — [[p:franya|Франка Ігнатівна]] і [[p:leonid_hr|Леонід Талімонович]] Грищенки; на нижньому фото — сестра Франі [[p:mariia_ser|Марія Ігнатівна]] (Тихонова). Фото з родинного архіву, надіслано 21.12.2026.",
+  "portrait": true,
+  "pc": {
+   "x": 0.5,
+   "y": 0.0519,
+   "s": 0.5,
+   "r": 1.125
+  }
+ },
+ {
+  "key": "dph-del-franya-leonid-leonid_hr",
+  "kind": "photodel",
+  "person": "leonid_hr",
+  "of": "dph-franya-leonid-leonid_hr"
+ },
+ {
+  "key": "dph-franya-leonid-o2-mariia_ser",
+  "kind": "photo",
+  "person": "mariia_ser",
+  "file": "dph-franya-leonid-o2.jpg",
+  "thumb": "dph-franya-leonid-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Підпис родини: «Бабушка Франя и дед Леня, внизу бабушкина сестра Мария». Угорі — [[p:franya|Франка Ігнатівна]] і [[p:leonid_hr|Леонід Талімонович]] Грищенки; на нижньому фото — сестра Франі [[p:mariia_ser|Марія Ігнатівна]] (Тихонова). Фото з родинного архіву, надіслано 21.12.2026."
+ },
+ {
+  "key": "dph-del-franya-leonid-mariia_ser",
+  "kind": "photodel",
+  "person": "mariia_ser",
+  "of": "dph-franya-leonid-mariia_ser"
+ },
+ {
+  "key": "dph-semen-nahorody-o2-semen_der",
+  "kind": "photo",
+  "person": "semen_der",
+  "file": "dph-semen-nahorody-o2.jpg",
+  "thumb": "dph-semen-nahorody-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Родинний архів Дергачових, надіслано 21.12.2026. Підпис родини до фото 2–5 (спільний): «Это твой прадед Дергачев Семён Матвеевич и прабабушка Мария Владимировна. Внизу семья Дергачевых. На фото внизу слева твой папа Руслан.» Є припущення, що тут — Семен Матвійович Дергачов (з нагородами), на підставі цього підпису."
+ },
+ {
+  "key": "dph-del-semen-nahorody-semen_der",
+  "kind": "photodel",
+  "person": "semen_der",
+  "of": "dph-semen-nahorody-semen_der"
+ },
+ {
+  "key": "dph-semen-mariia-o2-semen_der",
+  "kind": "photo",
+  "person": "semen_der",
+  "file": "dph-semen-mariia-o2.jpg",
+  "thumb": "dph-semen-mariia-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Родинний архів Дергачових, надіслано 21.12.2026. Підпис родини до фото 2–5 (спільний): «Это твой прадед Дергачев Семён Матвеевич и прабабушка Мария Владимировна. Внизу семья Дергачевых. На фото внизу слева твой папа Руслан.» Є припущення, що тут — Семен Матвійович і Марія Володимирівна Дергачови в літньому віці, на підставі цього підпису."
+ },
+ {
+  "key": "dph-del-semen-mariia-semen_der",
+  "kind": "photodel",
+  "person": "semen_der",
+  "of": "dph-semen-mariia-semen_der"
+ },
+ {
+  "key": "dph-semen-mariia-o2-mariia_vol_der",
+  "kind": "photo",
+  "person": "mariia_vol_der",
+  "file": "dph-semen-mariia-o2.jpg",
+  "thumb": "dph-semen-mariia-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Родинний архів Дергачових, надіслано 21.12.2026. Підпис родини до фото 2–5 (спільний): «Это твой прадед Дергачев Семён Матвеевич и прабабушка Мария Владимировна. Внизу семья Дергачевых. На фото внизу слева твой папа Руслан.» Є припущення, що тут — Семен Матвійович і Марія Володимирівна Дергачови в літньому віці, на підставі цього підпису."
+ },
+ {
+  "key": "dph-del-semen-mariia-mariia_vol_der",
+  "kind": "photodel",
+  "person": "mariia_vol_der",
+  "of": "dph-semen-mariia-mariia_vol_der"
+ },
+ {
+  "key": "dph-semen-palto-o2-semen_der",
+  "kind": "photo",
+  "person": "semen_der",
+  "file": "dph-semen-palto-o2.jpg",
+  "thumb": "dph-semen-palto-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Родинний архів Дергачових, надіслано 21.12.2026. Підпис родини до фото 2–5 (спільний): «Это твой прадед Дергачев Семён Матвеевич и прабабушка Мария Владимировна. Внизу семья Дергачевых. На фото внизу слева твой папа Руслан.» Є припущення, що тут — Семен Матвійович Дергачов (у шкіряному пальті й шапці), на підставі цього підпису."
+ },
+ {
+  "key": "dph-del-semen-palto-semen_der",
+  "kind": "photodel",
+  "person": "semen_der",
+  "of": "dph-semen-palto-semen_der"
+ },
+ {
+  "key": "dph-simia-derhachovykh-o2-semen_der",
+  "kind": "photo",
+  "person": "semen_der",
+  "file": "dph-simia-derhachovykh-o2.jpg",
+  "thumb": "dph-simia-derhachovykh-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Родинне фото Дергачових, надіслано 21.12.2026. Підпис родини: «Это твой прадед Дергачев Семён Матвеевич и прабабушка Мария Владимировна. Внизу семья Дергачевых. На фото внизу слева твой папа Руслан.» За словами родини, внизу ліворуч — [[p:ruslan_d|Руслан Валентинович]]. Хто інші — поки не підписано."
+ },
+ {
+  "key": "dph-del-simia-derhachovykh-semen_der",
+  "kind": "photodel",
+  "person": "semen_der",
+  "of": "dph-simia-derhachovykh-semen_der"
+ },
+ {
+  "key": "dph-simia-derhachovykh-o2-mariia_vol_der",
+  "kind": "photo",
+  "person": "mariia_vol_der",
+  "file": "dph-simia-derhachovykh-o2.jpg",
+  "thumb": "dph-simia-derhachovykh-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Родинне фото Дергачових, надіслано 21.12.2026. Підпис родини: «Это твой прадед Дергачев Семён Матвеевич и прабабушка Мария Владимировна. Внизу семья Дергачевых. На фото внизу слева твой папа Руслан.» За словами родини, внизу ліворуч — [[p:ruslan_d|Руслан Валентинович]]. Хто інші — поки не підписано."
+ },
+ {
+  "key": "dph-del-simia-derhachovykh-mariia_vol_der",
+  "kind": "photodel",
+  "person": "mariia_vol_der",
+  "of": "dph-simia-derhachovykh-mariia_vol_der"
+ },
+ {
+  "key": "dph-simia-derhachovykh-o2-ruslan_d",
+  "kind": "photo",
+  "person": "ruslan_d",
+  "file": "dph-simia-derhachovykh-o2.jpg",
+  "thumb": "dph-simia-derhachovykh-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Родинне фото Дергачових, надіслано 21.12.2026. Підпис родини: «Это твой прадед Дергачев Семён Матвеевич и прабабушка Мария Владимировна. Внизу семья Дергачевых. На фото внизу слева твой папа Руслан.» За словами родини, внизу ліворуч — [[p:ruslan_d|Руслан Валентинович]]. Хто інші — поки не підписано."
+ },
+ {
+  "key": "dph-del-simia-derhachovykh-ruslan_d",
+  "kind": "photodel",
+  "person": "ruslan_d",
+  "of": "dph-simia-derhachovykh-ruslan_d"
+ },
+ {
+  "key": "dph-derhachovy-molodi-o2-semen_der",
+  "kind": "photo",
+  "person": "semen_der",
+  "file": "dph-derhachovy-molodi-o2.jpg",
+  "thumb": "dph-derhachovy-molodi-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Підпис родини: «Дергачевы в молодости». Чоловік у військовій формі з погонами й медалями, поруч жінка. Є припущення, що це Семен Матвійович і Марія Володимирівна Дергачови, на підставі підпису й того, що фото надіслано разом з їхніми. Надіслано 21.12.2026."
+ },
+ {
+  "key": "dph-del-derhachovy-molodi-semen_der",
+  "kind": "photodel",
+  "person": "semen_der",
+  "of": "dph-derhachovy-molodi-semen_der"
+ },
+ {
+  "key": "dph-derhachovy-molodi-o2-mariia_vol_der",
+  "kind": "photo",
+  "person": "mariia_vol_der",
+  "file": "dph-derhachovy-molodi-o2.jpg",
+  "thumb": "dph-derhachovy-molodi-o2-t.jpg",
+  "caption": "Обрізано по краю знімка (без рамки й тла), 21.12.2026. Підпис родини: «Дергачевы в молодости». Чоловік у військовій формі з погонами й медалями, поруч жінка. Є припущення, що це Семен Матвійович і Марія Володимирівна Дергачови, на підставі підпису й того, що фото надіслано разом з їхніми. Надіслано 21.12.2026."
+ },
+ {
+  "key": "dph-del-derhachovy-molodi-mariia_vol_der",
+  "kind": "photodel",
+  "person": "mariia_vol_der",
+  "of": "dph-derhachovy-molodi-mariia_vol_der"
+ },
+ {
+  "key": "dph-del-simia-c-semen_der",
+  "kind": "photodel",
+  "person": "semen_der",
+  "of": "dph-simia-derhachovykh-c-semen_der"
+ },
+ {
+  "key": "dph-del-simia-c-mariia_vol_der",
+  "kind": "photodel",
+  "person": "mariia_vol_der",
+  "of": "dph-simia-derhachovykh-c-mariia_vol_der"
+ },
+ {
+  "key": "dph-del-simia-c-ruslan_d",
+  "kind": "photodel",
+  "person": "ruslan_d",
+  "of": "dph-simia-derhachovykh-c-ruslan_d"
+ },
+ {
+  "key": "dph-irsh-semen_der",
+  "kind": "personpatch",
+  "person": "semen_der",
+  "append": "Жили в Іршанську (Житомирщина) — за словами Максима (21.12.2026), майже напевно."
+ },
+ {
+  "key": "dph-irsh-mariia_vol_der",
+  "kind": "personpatch",
+  "person": "mariia_vol_der",
+  "append": "Жили в Іршанську (Житомирщина) — за словами Максима (21.12.2026), майже напевно."
  }
 ]
